@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dogukansoysal.github.io/sitemap.xml
